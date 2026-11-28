@@ -2,88 +2,88 @@
   "per_gw": [
     {
       "event": 1,
-      "brier_m0_full": 0.2563915118397086,
-      "brier_m6_full": 0.2563915118397086,
+      "brier_m0_full": 0.25731364298724957,
+      "brier_m6_full": 0.25731364298724957,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 2,
-      "brier_m0_full": 0.24318161164359248,
-      "brier_m6_full": 0.24318161164359248,
+      "brier_m0_full": 0.244080173943912,
+      "brier_m6_full": 0.244080173943912,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 3,
-      "brier_m0_full": 0.2530748895684676,
-      "brier_m6_full": 0.2530748895684676,
+      "brier_m0_full": 0.2539349813115868,
+      "brier_m6_full": 0.2539349813115868,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 4,
-      "brier_m0_full": 0.25121207216321023,
-      "brier_m6_full": 0.25121207216321023,
+      "brier_m0_full": 0.2528243635137413,
+      "brier_m6_full": 0.2528243635137413,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 5,
-      "brier_m0_full": 0.23814026320173248,
-      "brier_m6_full": 0.23814026320173248,
+      "brier_m0_full": 0.23973321672497086,
+      "brier_m6_full": 0.23973321672497086,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 6,
-      "brier_m0_full": 0.23664101282691988,
-      "brier_m6_full": 0.23664101282691988,
+      "brier_m0_full": 0.23823396635015825,
+      "brier_m6_full": 0.23823396635015825,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 7,
-      "brier_m0_full": 0.2271799733865602,
-      "brier_m6_full": 0.2271799733865602,
+      "brier_m0_full": 0.22877054224883567,
+      "brier_m6_full": 0.22877054224883567,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 8,
-      "brier_m0_full": 0.24646231523002826,
-      "brier_m6_full": 0.24646231523002826,
+      "brier_m0_full": 0.24730312240491614,
+      "brier_m6_full": 0.24730312240491614,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 9,
-      "brier_m0_full": 0.22816908789386403,
-      "brier_m6_full": 0.22816908789386403,
+      "brier_m0_full": 0.22900864013267,
+      "brier_m6_full": 0.22900864013267,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 10,
-      "brier_m0_full": 0.2219598544973545,
-      "brier_m6_full": 0.2219598544973545,
+      "brier_m0_full": 0.22279690806878308,
+      "brier_m6_full": 0.22279690806878308,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 11,
-      "brier_m0_full": 0.21357184305967686,
-      "brier_m6_full": 0.21357184305967686,
+      "brier_m0_full": 0.21218089350478073,
+      "brier_m6_full": 0.21218089350478073,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
