@@ -1,0 +1,43 @@
+{
+  "gameweek": 14,
+  "recommended": {
+    "squad": [
+      4,
+      5,
+      9,
+      57,
+      78,
+      125,
+      154,
+      226,
+      236,
+      260,
+      379,
+      421,
+      426,
+      465,
+      534
+    ],
+    "starting_xi": [
+      4,
+      5,
+      9,
+      78,
+      154,
+      226,
+      236,
+      260,
+      379,
+      426,
+      465
+    ],
+    "captain": 78,
+    "vice_captain": 426
+  },
+  "played": null,
+  "bank": 0.0,
+  "free_transfers": 1,
+  "transfers_made": [],
+  "chips_used": [],
+  "chip_active": null
+}
