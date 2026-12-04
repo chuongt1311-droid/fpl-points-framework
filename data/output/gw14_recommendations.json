@@ -3,7 +3,7 @@
   "total_cost": 100.0,
   "budget": 100.0,
   "next_gw_expected_points": 68.89,
-  "horizon_weighted_xpts": 260.83,
+  "horizon_weighted_xpts": 263.8,
   "xi_correction_gain": 0.15,
   "captain": {
     "id": 78,
@@ -107,7 +107,7 @@
       "web_name": "Palmer",
       "position": "MID",
       "team": 6,
-      "price": 9.7,
+      "price": 9.6,
       "weighted_xpts": 19.59,
       "is_starting": true,
       "is_captain": false,
@@ -136,12 +136,12 @@
       "is_vice_captain": false
     },
     {
-      "id": 421,
-      "web_name": "Heaven",
+      "id": 269,
+      "web_name": "Sessegnon",
       "position": "DEF",
-      "team": 16,
-      "price": 4.2,
-      "weighted_xpts": 12.44,
+      "team": 10,
+      "price": 4.3,
+      "weighted_xpts": 15.42,
       "is_starting": false,
       "is_captain": false,
       "is_vice_captain": false
