@@ -3,7 +3,7 @@
   "total_cost": 100.0,
   "budget": 100.0,
   "next_gw_expected_points": 58.58,
-  "horizon_weighted_xpts": 246.55,
+  "horizon_weighted_xpts": 246.59,
   "xi_correction_gain": 0.39,
   "captain": {
     "id": 379,
@@ -158,12 +158,12 @@
       "is_vice_captain": false
     },
     {
-      "id": 497,
-      "web_name": "Dubravka",
+      "id": 111,
+      "web_name": "Steele",
       "position": "GK",
-      "team": 19,
+      "team": 5,
       "price": 3.8,
-      "weighted_xpts": 1.24,
+      "weighted_xpts": 1.28,
       "is_starting": false,
       "is_captain": false,
       "is_vice_captain": false
