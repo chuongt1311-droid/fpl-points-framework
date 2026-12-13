@@ -1,0 +1,327 @@
+{
+  "run_id": "7ee68755-31fc-428f-bc85-5b4e58238639",
+  "asof": "20261213T005808Z",
+  "asof_iso": "2026-12-13T00:58:08.652182+00:00",
+  "git_sha": "511b0ed15784f07ecebcdf1ec05289450549cc89",
+  "git_dirty": true,
+  "config_sha256": "03c3dd193c1691aa0edae8eab0ab166212c74fd09449fb05fb873a63830ff98e",
+  "trigger": "schedule",
+  "target_gameweek": 16,
+  "deadline_utc": "2026-12-19T11:00:00Z",
+  "hours_to_deadline": 154.03092994944444,
+  "provenance": "recorded",
+  "archived": [
+    {
+      "domain": "projections",
+      "gw": 1,
+      "model": "m0_rules",
+      "path": "projections/gw=1/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 10,
+      "model": "m0_rules",
+      "path": "projections/gw=10/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 11,
+      "model": "m0_rules",
+      "path": "projections/gw=11/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 12,
+      "model": "m0_rules",
+      "path": "projections/gw=12/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 13,
+      "model": "m0_rules",
+      "path": "projections/gw=13/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 14,
+      "model": "m0_rules",
+      "path": "projections/gw=14/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 15,
+      "model": "m0_rules",
+      "path": "projections/gw=15/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 16,
+      "model": "m0_rules",
+      "path": "projections/gw=16/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 2,
+      "model": "m0_rules",
+      "path": "projections/gw=2/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 3,
+      "model": "m0_rules",
+      "path": "projections/gw=3/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 4,
+      "model": "m0_rules",
+      "path": "projections/gw=4/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 5,
+      "model": "m0_rules",
+      "path": "projections/gw=5/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 6,
+      "model": "m0_rules",
+      "path": "projections/gw=6/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 7,
+      "model": "m0_rules",
+      "path": "projections/gw=7/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 8,
+      "model": "m0_rules",
+      "path": "projections/gw=8/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 9,
+      "model": "m0_rules",
+      "path": "projections/gw=9/asof=20261213T005808Z/model=m0_rules/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 1,
+      "model": "m2_xg",
+      "path": "projections/gw=1/asof=20261213T005808Z/model=m2_xg/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 1,
+      "model": "m3_understat",
+      "path": "projections/gw=1/asof=20261213T005808Z/model=m3_understat/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 10,
+      "model": "m6_news",
+      "path": "projections/gw=10/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 11,
+      "model": "m6_news",
+      "path": "projections/gw=11/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 12,
+      "model": "m6_news",
+      "path": "projections/gw=12/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 13,
+      "model": "m6_news",
+      "path": "projections/gw=13/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 14,
+      "model": "m6_news",
+      "path": "projections/gw=14/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 15,
+      "model": "m6_news",
+      "path": "projections/gw=15/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 16,
+      "model": "m6_news",
+      "path": "projections/gw=16/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 4,
+      "model": "m6_news",
+      "path": "projections/gw=4/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 5,
+      "model": "m6_news",
+      "path": "projections/gw=5/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 6,
+      "model": "m6_news",
+      "path": "projections/gw=6/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 7,
+      "model": "m6_news",
+      "path": "projections/gw=7/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 8,
+      "model": "m6_news",
+      "path": "projections/gw=8/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "projections",
+      "gw": 9,
+      "model": "m6_news",
+      "path": "projections/gw=9/asof=20261213T005808Z/model=m6_news/players.parquet"
+    },
+    {
+      "domain": "decisions",
+      "gw": 10,
+      "model": null,
+      "path": "decisions/gw=10/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 11,
+      "model": null,
+      "path": "decisions/gw=11/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 12,
+      "model": null,
+      "path": "decisions/gw=12/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 13,
+      "model": null,
+      "path": "decisions/gw=13/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 14,
+      "model": null,
+      "path": "decisions/gw=14/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 15,
+      "model": null,
+      "path": "decisions/gw=15/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 16,
+      "model": null,
+      "path": "decisions/gw=16/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 1,
+      "model": null,
+      "path": "decisions/gw=1/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 2,
+      "model": null,
+      "path": "decisions/gw=2/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 3,
+      "model": null,
+      "path": "decisions/gw=3/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 4,
+      "model": null,
+      "path": "decisions/gw=4/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 5,
+      "model": null,
+      "path": "decisions/gw=5/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 6,
+      "model": null,
+      "path": "decisions/gw=6/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 7,
+      "model": null,
+      "path": "decisions/gw=7/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 8,
+      "model": null,
+      "path": "decisions/gw=8/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "decisions",
+      "gw": 9,
+      "model": null,
+      "path": "decisions/gw=9/asof=20261213T005808Z/recommendation.json"
+    },
+    {
+      "domain": "health",
+      "gw": 16,
+      "model": "m0_rules",
+      "path": "health/gw=16/asof=20261213T005808Z/model=m0_rules/model_health.json"
+    },
+    {
+      "domain": "health",
+      "gw": 16,
+      "model": "m2_xg",
+      "path": "health/gw=16/asof=20261213T005808Z/model=m2_xg/model_health.json"
+    },
+    {
+      "domain": "health",
+      "gw": 16,
+      "model": "m3_understat",
+      "path": "health/gw=16/asof=20261213T005808Z/model=m3_understat/model_health.json"
+    },
+    {
+      "domain": "transfers",
+      "gw": 2,
+      "model": null,
+      "path": "transfers/gw=2/asof=20261213T005808Z/transfers.json"
+    },
+    {
+      "domain": "transfers",
+      "gw": 3,
+      "model": null,
+      "path": "transfers/gw=3/asof=20261213T005808Z/transfers.json"
+    }
+  ]
+}

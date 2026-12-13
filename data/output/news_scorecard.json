@@ -2,112 +2,112 @@
   "per_gw": [
     {
       "event": 1,
-      "brier_m0_full": 0.2681852276867031,
-      "brier_m6_full": 0.2681852276867031,
+      "brier_m0_full": 0.2679689253187614,
+      "brier_m6_full": 0.2679689253187614,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 2,
-      "brier_m0_full": 0.2597280262690806,
-      "brier_m6_full": 0.2597280262690806,
+      "brier_m0_full": 0.2573873269435569,
+      "brier_m6_full": 0.2573873269435569,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 3,
-      "brier_m0_full": 0.26506860346585115,
-      "brier_m6_full": 0.26506860346585115,
+      "brier_m0_full": 0.264357169554876,
+      "brier_m6_full": 0.264357169554876,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 4,
-      "brier_m0_full": 0.2802872702748272,
-      "brier_m6_full": 0.2802872702748272,
+      "brier_m0_full": 0.2793283257460799,
+      "brier_m6_full": 0.2793283257460799,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 5,
-      "brier_m0_full": 0.2500751291021156,
-      "brier_m6_full": 0.2500751291021156,
+      "brier_m0_full": 0.24862793603198402,
+      "brier_m6_full": 0.24862793603198402,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 6,
-      "brier_m0_full": 0.26881575878727304,
-      "brier_m6_full": 0.26881575878727304,
+      "brier_m0_full": 0.26811819090454775,
+      "brier_m6_full": 0.26811819090454775,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 7,
-      "brier_m0_full": 0.25311061210911506,
-      "brier_m6_full": 0.25311061210911506,
+      "brier_m0_full": 0.25241408848968727,
+      "brier_m6_full": 0.25241408848968727,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 8,
-      "brier_m0_full": 0.2693646570337153,
-      "brier_m6_full": 0.2693646570337153,
+      "brier_m0_full": 0.265679637933898,
+      "brier_m6_full": 0.265679637933898,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 9,
-      "brier_m0_full": 0.24203227197346602,
-      "brier_m6_full": 0.24203227197346602,
+      "brier_m0_full": 0.23760648424543945,
+      "brier_m6_full": 0.23760648424543945,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 10,
-      "brier_m0_full": 0.24252781084656083,
-      "brier_m6_full": 0.24252781084656083,
+      "brier_m0_full": 0.2371231316137566,
+      "brier_m6_full": 0.2371231316137566,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 11,
-      "brier_m0_full": 0.25237748104187274,
-      "brier_m6_full": 0.25237748104187274,
+      "brier_m0_full": 0.25020347840422025,
+      "brier_m6_full": 0.25020347840422025,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 12,
-      "brier_m0_full": 0.23879371193415636,
-      "brier_m6_full": 0.23879371193415636,
+      "brier_m0_full": 0.23884515226337447,
+      "brier_m6_full": 0.23884515226337447,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 13,
-      "brier_m0_full": 0.22673976694567535,
-      "brier_m6_full": 0.22673976694567535,
+      "brier_m0_full": 0.23122236993270967,
+      "brier_m6_full": 0.23122236993270967,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0
     },
     {
       "event": 14,
-      "brier_m0_full": 0.2171371952217313,
-      "brier_m6_full": 0.2171371952217313,
+      "brier_m0_full": 0.21718833251513664,
+      "brier_m6_full": 0.21718833251513664,
       "brier_m0_newsonly": NaN,
       "brier_m6_newsonly": NaN,
       "n_news": 0

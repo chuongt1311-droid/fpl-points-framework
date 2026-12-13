@@ -1,0 +1,183 @@
+{
+  "gameweek": 16,
+  "total_cost": 100.0,
+  "budget": 100.0,
+  "next_gw_expected_points": 73.51,
+  "horizon_weighted_xpts": 238.96,
+  "xi_correction_gain": 0.0,
+  "captain": {
+    "id": 411,
+    "web_name": "Haaland"
+  },
+  "vice_captain": {
+    "id": 78,
+    "web_name": "Kroupi.Jr"
+  },
+  "squad": [
+    {
+      "id": 4,
+      "web_name": "Gabriel",
+      "position": "DEF",
+      "team": 1,
+      "price": 8.3,
+      "weighted_xpts": 21.97,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 9,
+      "web_name": "Hincapie",
+      "position": "DEF",
+      "team": 1,
+      "price": 5.2,
+      "weighted_xpts": 18.91,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 387,
+      "web_name": "O'Reilly",
+      "position": "DEF",
+      "team": 15,
+      "price": 6.2,
+      "weighted_xpts": 18.57,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 10,
+      "web_name": "White",
+      "position": "DEF",
+      "team": 1,
+      "price": 5.2,
+      "weighted_xpts": 18.43,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 411,
+      "web_name": "Haaland",
+      "position": "FWD",
+      "team": 15,
+      "price": 15.8,
+      "weighted_xpts": 24.88,
+      "is_starting": true,
+      "is_captain": true,
+      "is_vice_captain": false
+    },
+    {
+      "id": 379,
+      "web_name": "Isak",
+      "position": "FWD",
+      "team": 14,
+      "price": 9.4,
+      "weighted_xpts": 22.79,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 347,
+      "web_name": "Nmecha",
+      "position": "FWD",
+      "team": 13,
+      "price": 5.2,
+      "weighted_xpts": 16.99,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 529,
+      "web_name": "Roefs",
+      "position": "GK",
+      "team": 20,
+      "price": 4.8,
+      "weighted_xpts": 14.29,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 154,
+      "web_name": "Palmer",
+      "position": "MID",
+      "team": 6,
+      "price": 9.5,
+      "weighted_xpts": 22.77,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 78,
+      "web_name": "Kroupi.Jr",
+      "position": "MID",
+      "team": 3,
+      "price": 7.3,
+      "weighted_xpts": 22.4,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": true
+    },
+    {
+      "id": 398,
+      "web_name": "Foden",
+      "position": "MID",
+      "team": 15,
+      "price": 6.8,
+      "weighted_xpts": 18.9,
+      "is_starting": true,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 305,
+      "web_name": "Davis",
+      "position": "DEF",
+      "team": 12,
+      "price": 4.0,
+      "weighted_xpts": 5.75,
+      "is_starting": false,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 111,
+      "web_name": "Steele",
+      "position": "GK",
+      "team": 5,
+      "price": 3.8,
+      "weighted_xpts": 1.28,
+      "is_starting": false,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 489,
+      "web_name": "Yates",
+      "position": "MID",
+      "team": 18,
+      "price": 4.3,
+      "weighted_xpts": 9.98,
+      "is_starting": false,
+      "is_captain": false,
+      "is_vice_captain": false
+    },
+    {
+      "id": 212,
+      "web_name": "Hughes",
+      "position": "MID",
+      "team": 8,
+      "price": 4.2,
+      "weighted_xpts": 1.05,
+      "is_starting": false,
+      "is_captain": false,
+      "is_vice_captain": false
+    }
+  ]
+}
