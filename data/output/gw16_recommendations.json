@@ -3,7 +3,7 @@
   "total_cost": 100.0,
   "budget": 100.0,
   "next_gw_expected_points": 69.13,
-  "horizon_weighted_xpts": 267.94,
+  "horizon_weighted_xpts": 267.95,
   "xi_correction_gain": 1.19,
   "captain": {
     "id": 78,
@@ -141,7 +141,7 @@
       "position": "DEF",
       "team": 20,
       "price": 4.1,
-      "weighted_xpts": 11.89,
+      "weighted_xpts": 11.9,
       "is_starting": false,
       "is_captain": false,
       "is_vice_captain": false
@@ -152,7 +152,7 @@
       "position": "DEF",
       "team": 13,
       "price": 4.2,
-      "weighted_xpts": 11.59,
+      "weighted_xpts": 11.6,
       "is_starting": false,
       "is_captain": false,
       "is_vice_captain": false
