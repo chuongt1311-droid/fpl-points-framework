@@ -3,7 +3,7 @@
   "total_cost": 100.0,
   "budget": 100.0,
   "next_gw_expected_points": 74.59,
-  "horizon_weighted_xpts": 247.25,
+  "horizon_weighted_xpts": 238.54,
   "xi_correction_gain": 0.0,
   "captain": {
     "id": 154,
@@ -31,7 +31,7 @@
       "position": "DEF",
       "team": 1,
       "price": 5.2,
-      "weighted_xpts": 20.09,
+      "weighted_xpts": 20.1,
       "is_starting": true,
       "is_captain": false,
       "is_vice_captain": false
@@ -74,7 +74,7 @@
       "web_name": "Thiago",
       "position": "FWD",
       "team": 4,
-      "price": 7.8,
+      "price": 7.9,
       "weighted_xpts": 18.5,
       "is_starting": true,
       "is_captain": false,
@@ -169,12 +169,12 @@
       "is_vice_captain": false
     },
     {
-      "id": 489,
-      "web_name": "Yates",
+      "id": 212,
+      "web_name": "Hughes",
       "position": "MID",
-      "team": 18,
-      "price": 4.3,
-      "weighted_xpts": 9.77,
+      "team": 8,
+      "price": 4.2,
+      "weighted_xpts": 1.05,
       "is_starting": false,
       "is_captain": false,
       "is_vice_captain": false
